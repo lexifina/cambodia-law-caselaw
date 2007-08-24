@@ -1,0 +1,11 @@
+# Decision on defense request of a copy of the case file
+
+ដីកាសំរេចស្តីពីការស្នើសុំឯកសារថតចម្លង នៃ សំណុំរឿង ដោយមេធាវីការពារក្តី
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Office of the Co-Investigating Judges
+- Case file: CF002
+- Document number: A20
+- Kind: Order
+- Date: 2007-08-24 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 2332858 (ERN 00147966-00147967), <https://archive.eccc.gov.kh/api/documents/2332858/download?matterId=49>
