@@ -1,0 +1,11 @@
+# Forwarding Order for the purpose of separation
+
+ដីកាបញ្ជូនសំណុំរឿងទៅពិនិត្យដើម្បីបំបែកសំណុំរឿង
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Office of the Co-Investigating Judges
+- Case file: CF002
+- Document number: D17
+- Kind: Order
+- Date: 2007-09-18 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 2331880 (ERN 00148800-00148802), <https://archive.eccc.gov.kh/api/documents/2331880/download?matterId=49>
