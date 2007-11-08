@@ -6,6 +6,7 @@
 - Case file: CF001
 - Document number: C5/30
 - Kind: Order
-- Date: 2007-11-12 (document date recorded in the ECCC case file)
+- Date: 2007-11-08 (document date recorded in the ECCC case file)
 
 - `en.md`: English, document 991031 (ERN 00152853-00152853), <https://archive.eccc.gov.kh/api/documents/991031/download?matterId=49>
+- `km.md`: Khmer, document 989899 (ERN 00152855-00152855), <https://archive.eccc.gov.kh/api/documents/989899/download?matterId=49>
