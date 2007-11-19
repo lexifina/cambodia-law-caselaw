@@ -1,0 +1,11 @@
+# Recognition of Lawyer SAY Bory as KHIEU Samphan's lawyer
+
+ដីកាទទួលស្គាល់មេធាវី សាយ បូរី
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Office of the Co-Investigating Judges
+- Case file: CF002
+- Document number: D41
+- Kind: Decision
+- Date: 2007-11-19 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 2334307 (ERN 00152999-00153000), <https://archive.eccc.gov.kh/api/documents/2334307/download?matterId=49>
