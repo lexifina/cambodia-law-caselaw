@@ -1,0 +1,11 @@
+# [REDACTED] CIJ' Recognition of lawyer Silke Studzinsky
+
+[កោសលុប] សេចក្តីសម្រេចទទួលស្គាល់មេធាវី Silke Studznsky
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Office of the Co-Investigating Judges
+- Case file: CF002
+- Document number: D22/7/9
+- Kind: Decision
+- Date: 2008-03-18 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 2462201 (ERN 00172169-00172171), <https://archive.eccc.gov.kh/api/documents/2462201/download?matterId=49>
