@@ -1,0 +1,11 @@
+# Decision on civil party participation in provisional detention appeals
+
+សាលដីកាអំពីការចូលរួមរបស់ដើមបណ្តឹងរដ្ឋប្បវេណីក្នុងរឿងបណ្តឹងឧទ្ធរណ៍ប្រឆាំង នឹងដីកាសម្រេចឃុំខ្លួនបណ្តោះអាសន្នជនត្រូវចោទ នួន ជា
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Pre-Trial Chamber
+- Case file: CF002
+- Document number: C11/53
+- Kind: Decision
+- Date: 2008-03-20 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 1139845 (ERN 00172886-00172906), <https://archive.eccc.gov.kh/api/documents/1139845/download?matterId=49>
