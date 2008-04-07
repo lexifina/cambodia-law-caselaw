@@ -1,0 +1,11 @@
+# Direction on filing responses to request for redactions
+
+ដីកាបង្គាប់ឱ្យដាក់សេចក្តីសន្និដ្ឋានតបទៅនឹងសំណើសុំដកចេញផ្នែកមួយចំនួន
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Pre-Trial Chamber
+- Case file: CF002
+- Document number: C11/56
+- Kind: Order
+- Date: 2008-04-07 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 2336196 (ERN 00177251-00177252), <https://archive.eccc.gov.kh/api/documents/2336196/download?matterId=49>
