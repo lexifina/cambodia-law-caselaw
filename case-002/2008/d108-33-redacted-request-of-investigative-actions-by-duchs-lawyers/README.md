@@ -1,0 +1,11 @@
+# [REDACTED] Request of Investigative Actions by DUCH's lawyers
+
+[កោសលុប] លិខិតរបស់មេធាវី ឌុច សំណើធ្វើកិច្ចស៊ើបសួរ អនុវត្តតាមវិធានលេខ៥៥(៥) និង(១០) និង៥៨(៦) នៃវិធានផ្ទៃក្នុង
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Office of the Co-Investigating Judges
+- Case file: CF002
+- Document number: D108/33
+- Kind: Order
+- Date: 2008-05-07 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 2422744 (ERN 00195488-00195494), <https://archive.eccc.gov.kh/api/documents/2422744/download?matterId=49>
