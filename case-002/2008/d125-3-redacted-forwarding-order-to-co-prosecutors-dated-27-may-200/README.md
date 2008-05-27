@@ -1,4 +1,4 @@
-# [REDACTED] Forwarding Order to Co-Prosecutors dated 27 May 2008
+# [Expurgé] Ordonnance de soit communiqué aux co-procureurs en date du 27 mai 2008
 
 [កោសលុប] ដីកាបញ្ជូនសំណុំរឿងទៅពិនិត្យ​ ចុះថ្ងៃទី២៧ ខែឧសភា ឆ្នាំ២០០៨
 
@@ -9,3 +9,4 @@
 - Date: 2008-05-27 (document date recorded in the ECCC case file)
 
 - `km.md`: Khmer, document 2423829 (ERN 00272258-00272259), <https://archive.eccc.gov.kh/api/documents/2423829/download?matterId=49>
+- `fr.md`: French, document 2424006 (ERN 00272260-00272261), <https://archive.eccc.gov.kh/api/documents/2424006/download?matterId=49>
