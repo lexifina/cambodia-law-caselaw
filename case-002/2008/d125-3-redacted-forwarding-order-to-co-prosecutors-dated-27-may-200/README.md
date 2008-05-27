@@ -1,0 +1,11 @@
+# [REDACTED] Forwarding Order to Co-Prosecutors dated 27 May 2008
+
+[កោសលុប] ដីកាបញ្ជូនសំណុំរឿងទៅពិនិត្យ​ ចុះថ្ងៃទី២៧ ខែឧសភា ឆ្នាំ២០០៨
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Office of the Co-Investigating Judges
+- Case file: CF002
+- Document number: D125/3
+- Kind: Order
+- Date: 2008-05-27 (document date recorded in the ECCC case file)
+
+- `km.md`: Khmer, document 2423829 (ERN 00272258-00272259), <https://archive.eccc.gov.kh/api/documents/2423829/download?matterId=49>
