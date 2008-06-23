@@ -1,0 +1,11 @@
+# [REDACTED] Order refusing the request for release of KHIEU Samphan
+
+[កោសលុប] ដីកាសម្រេចបដិសេធសំណើសុំឲ្យដោះលែង ខៀវ សំផន
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Office of the Co-Investigating Judges
+- Case file: CF002
+- Document number: C36/III
+- Kind: Order
+- Date: 2008-06-23 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 2421558 (ERN 00198508-00198512), <https://archive.eccc.gov.kh/api/documents/2421558/download?matterId=49>
