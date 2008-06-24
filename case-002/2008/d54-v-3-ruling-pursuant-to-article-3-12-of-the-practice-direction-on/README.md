@@ -9,3 +9,4 @@
 - Date: 2008-06-24 (document date recorded in the ECCC case file)
 
 - `en.md`: English, document 1141763 (ERN 00207776-00207777), <https://archive.eccc.gov.kh/api/documents/1141763/download?matterId=49>
+- `km.md`: Khmer, document 1141118 (ERN 00207778-00207779), <https://archive.eccc.gov.kh/api/documents/1141118/download?matterId=49>
