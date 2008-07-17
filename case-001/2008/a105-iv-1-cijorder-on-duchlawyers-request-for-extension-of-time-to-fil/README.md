@@ -1,0 +1,11 @@
+# CIJ'Order on Duch'lawyers' Request for extension of time to file translation
+
+ដីកាសម្រេចលើពាក្យសុំពន្យារពេលនៃបញ្ជីបកប្រែភាសា
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Office of the Co-Investigating Judges
+- Case file: CF001
+- Document number: A105/IV/1
+- Kind: Order
+- Date: 2008-07-17 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 991246 (ERN 00204665-00204666), <https://archive.eccc.gov.kh/api/documents/991246/download?matterId=49>
