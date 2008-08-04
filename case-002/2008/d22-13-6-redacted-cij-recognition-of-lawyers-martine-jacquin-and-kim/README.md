@@ -10,3 +10,4 @@
 
 - `en.md`: English, document 2464605 (ERN 00209695-00209697), <https://archive.eccc.gov.kh/api/documents/2464605/download?matterId=49>
 - `km.md`: Khmer, document 2463644 (ERN 00209691-00209694), <https://archive.eccc.gov.kh/api/documents/2463644/download?matterId=49>
+- `fr.md`: French, document 2462126 (ERN 00209698-00209700), <https://archive.eccc.gov.kh/api/documents/2462126/download?matterId=49>
