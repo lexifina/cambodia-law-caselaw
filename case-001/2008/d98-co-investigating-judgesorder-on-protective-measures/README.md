@@ -1,0 +1,11 @@
+# Co-Investigating Judges'Order on Protective measures
+
+ដីកាសម្រេចលើវិធានការការពារ លើដើមបណ្តឹងរដ្ឋប្បវេណី
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Office of the Co-Investigating Judges
+- Case file: CF001
+- Document number: D98
+- Kind: Order
+- Date: 2008-08-08 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 989438 (ERN 00251722-00251726), <https://archive.eccc.gov.kh/api/documents/989438/download?matterId=49>
