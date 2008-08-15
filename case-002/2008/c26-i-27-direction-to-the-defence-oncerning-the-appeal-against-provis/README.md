@@ -1,0 +1,11 @@
+# Direction to the defence oncerning the appeal against provisonal detention order
+
+សេចក្តីបង្គាប់ដល់មេធាវីការពារក្តីស្តីពីបណ្តឹងឧទ្ធរណ៍ប្រឆាំងចពោះដីកាសម្រេចឃុំខ្លួនបណ្តោះអាសន្ន
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Pre-Trial Chamber
+- Case file: CF002
+- Document number: C26/I/27
+- Kind: Order
+- Date: 2008-08-15 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 2328903 (ERN 00212353-00212355), <https://archive.eccc.gov.kh/api/documents/2328903/download?matterId=49>
