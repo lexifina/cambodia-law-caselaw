@@ -1,0 +1,11 @@
+# Decision on Nuon Chea's appeal against order refusing request for annulment
+
+សាលដីកាលើបណ្តឹងឧទ្ធរណ៍របស់លោក នួន ជា ប្រឆាំងចំពោះដីកាបដិសេធពាក្យសុំមោឃភាព
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Pre-Trial Chamber
+- Case file: CF002
+- Document number: D55/I/8
+- Kind: Decision
+- Date: 2008-08-26 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 1138675 (ERN 00219322-00219333), <https://archive.eccc.gov.kh/api/documents/1138675/download?matterId=49>
