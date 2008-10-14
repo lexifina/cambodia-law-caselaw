@@ -1,0 +1,11 @@
+# Decision on Ieng Sary's Motion to Disqualify Amicus Curiae
+
+សេចក្តីសម្រេចលើពាក្យសុំរបស់លោក អៀង សារី សុំដកអ្នកដែលមិនមែនជាភាគីនៃរឿងក្តី
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Pre-Trial Chamber
+- Case file: CF001
+- Document number: D99/3/23
+- Kind: Decision
+- Date: 2008-10-14 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 989759 (ERN 00231777-00231778), <https://archive.eccc.gov.kh/api/documents/989759/download?matterId=49>
