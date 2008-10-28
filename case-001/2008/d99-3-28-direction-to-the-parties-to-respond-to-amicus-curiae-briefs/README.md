@@ -1,0 +1,11 @@
+# Direction to the Parties to Respond to Amicus Curiae Briefs
+
+សេចក្តីបង្គាប់ឱ្យ្យភាគីដាក់សារណាតបចំពោះសារណារបស់អ្នកដែលមិនមែនជាភាគីនៃរឿងក្តី
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Pre-Trial Chamber
+- Case file: CF001
+- Document number: D99/3/28
+- Kind: Order
+- Date: 2008-10-28 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 989893 (ERN 00235107-00235108), <https://archive.eccc.gov.kh/api/documents/989893/download?matterId=49>
