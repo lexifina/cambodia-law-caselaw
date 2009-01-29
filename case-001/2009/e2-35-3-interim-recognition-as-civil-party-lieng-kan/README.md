@@ -1,0 +1,11 @@
+# Interim Recognition as Civil Party - LIeng Kan
+
+ការទទួលស្គាល់ លោកស្រី លៀង កន ជាដើមបណ្តឹងរដ្ឋប្បវេណីបណ្តោះអាសន្ន
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Trial Chamber
+- Case file: CF001
+- Document number: E2/35/3
+- Kind: Decision
+- Date: 2009-01-29 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 987335 (ERN 00275658-00275659), <https://archive.eccc.gov.kh/api/documents/987335/download?matterId=49>
