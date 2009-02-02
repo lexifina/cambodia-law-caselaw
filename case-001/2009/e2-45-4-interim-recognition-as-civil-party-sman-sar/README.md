@@ -1,0 +1,11 @@
+# Interim Recognition as Civil Party - Sman Sar
+
+ការទទួលស្គាល់ លោកស្រី ស្មាន ស ជាដើមបណ្តឹងរដ្ឋប្បវេណីបណ្តោះអាសន្ន
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Trial Chamber
+- Case file: CF001
+- Document number: E2/45/4
+- Kind: Decision
+- Date: 2009-02-02 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 985863 (ERN 00277348-00277349), <https://archive.eccc.gov.kh/api/documents/985863/download?matterId=49>
