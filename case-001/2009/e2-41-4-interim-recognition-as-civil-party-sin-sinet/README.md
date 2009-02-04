@@ -1,0 +1,11 @@
+# Interim Recognition as Civil Party - Sin Sinét
+
+ការទទួលស្គាល់លោកស្រី ស៊ិន ស៊ីណែត ហៅ ស្រ៊ុន ជាដើមបណ្តឹងរដ្ឋប្បវេណីបណ្តោះអាសន្ន
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Trial Chamber
+- Case file: CF001
+- Document number: E2/41/4
+- Kind: Decision
+- Date: 2009-02-04 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 985171 (ERN 00278413-00278414), <https://archive.eccc.gov.kh/api/documents/985171/download?matterId=49>
