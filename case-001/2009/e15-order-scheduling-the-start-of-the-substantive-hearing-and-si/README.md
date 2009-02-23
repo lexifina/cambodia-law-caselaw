@@ -1,0 +1,11 @@
+# Order Scheduling the Start of the Substantive Hearing and Sitting Days for First Three Months
+
+ដីកាសម្រេចកំណត់កាលបរិច្ឆេទចាប់ផ្តើមសវនាការលើអង្គសេចក្តី និង ថ្ងៃជំនុំជម្រះសម្រាប់រយៈពេលបីខែដំបូង
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Trial Chamber
+- Case file: CF001
+- Document number: E15
+- Kind: Order
+- Date: 2009-02-23 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 985607 (ERN 00283386-00283388), <https://archive.eccc.gov.kh/api/documents/985607/download?matterId=49>
