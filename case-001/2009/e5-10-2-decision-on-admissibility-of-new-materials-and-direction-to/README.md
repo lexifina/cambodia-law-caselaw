@@ -1,0 +1,11 @@
+# Decision on admissibility of new materials and direction to the parties
+
+សេចក្តីសម្រេចអំពីភាពអាចទទួលយកបាននៃភស្តុតាងថ្មី និង សេចក្តីណែនាំដល់ភាគីទាំងអស់
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Trial Chamber
+- Case file: CF001
+- Document number: E5/10/2
+- Kind: Decision
+- Date: 2009-03-10 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 984719 (ERN 00286990-00286994), <https://archive.eccc.gov.kh/api/documents/984719/download?matterId=49>
