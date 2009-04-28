@@ -1,0 +1,11 @@
+# CIJ' Note on the transfert of additional document of the Case File 001 to the Case File 002
+
+ដីកាសម្រេចផ្ទេរឯកសារបន្ថែមនៃសំណុំរឿងលេខ ០០១ ទៅក្នុង សំណុំរឿងលេខ ០០២
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Office of the Co-Investigating Judges
+- Case file: CF002
+- Document number: D108/58
+- Kind: Order
+- Date: 2009-04-28 (document date recorded in the ECCC case file)
+
+- `km.md`: Khmer, document 2330652 (ERN 00322942-00322943), <https://archive.eccc.gov.kh/api/documents/2330652/download?matterId=49>
