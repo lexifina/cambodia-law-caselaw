@@ -1,0 +1,11 @@
+# [REDACTED] Forwarding order on date 13 July 2009
+
+[កោសលុប] ដីកាបញ្ជូនសំណុំរឿងទៅពិនិត្យ ចុះថ្ងៃទី១៣ ខែ កក្កដា ឆ្នាំ ២០០៩
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Office of the Co-Investigating Judges
+- Case file: CF002
+- Document number: D232/2
+- Kind: Order
+- Date: 2009-07-13 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 2425352 (ERN 00400394-00400395), <https://archive.eccc.gov.kh/api/documents/2425352/download?matterId=49>
