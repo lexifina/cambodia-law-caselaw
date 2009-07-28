@@ -1,0 +1,11 @@
+# Order on use of statements which were or may have been obtained by torture
+
+ដីកាសម្រេចលើការប្រើប្រាស់ភស្តុតាងដែលបានមក ឬដែលអាចបានមកដោយ ការធ្វើ ទារុណកម្ម
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Trial Chamber
+- Case file: CF002
+- Document number: E3/1555
+- Kind: Order
+- Date: 2009-07-28 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 1046844 (ERN 00355926-00355933), <https://archive.eccc.gov.kh/api/documents/1046844/download?matterId=49>
