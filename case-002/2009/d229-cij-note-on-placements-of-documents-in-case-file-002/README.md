@@ -9,3 +9,4 @@
 - Date: 2009-10-27 (document date recorded in the ECCC case file)
 
 - `en.md`: English, document 2325667 (ERN 00402709-00402710), <https://archive.eccc.gov.kh/api/documents/2325667/download?matterId=49>
+- `km.md`: Khmer, document 2336194 (ERN 00398257-00398258), <https://archive.eccc.gov.kh/api/documents/2336194/download?matterId=49>
