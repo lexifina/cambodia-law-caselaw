@@ -1,0 +1,11 @@
+# Decision on the Appeal from the Order on the Request to Seek Exculpatory Evidence in the Shared Material Drive
+
+សាលដីកាលើបណ្តឹងឧទ្ធរណ៍ប្រឆាំងនឹងដីកាសម្រេច លើសំណើសុំស្វែងរកភស្តុតាងដោះបន្ទុកនៅក្នុងឃ្លាំងផ្ទុករួម
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Pre-Trial Chamber
+- Case file: CF002
+- Document number: D164/3/6
+- Kind: Decision
+- Date: 2009-11-12 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 1142738 (ERN 00384466-00384483), <https://archive.eccc.gov.kh/api/documents/1142738/download?matterId=49>
