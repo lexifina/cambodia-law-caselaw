@@ -1,4 +1,4 @@
-# Power Delegation Decision
+# Décision de délégation de signature
 
 សេចក្តីសម្រេចផ្ទេរសិទ្ធិ
 
@@ -9,3 +9,4 @@
 - Date: 2009-12-22 (document date recorded in the ECCC case file)
 
 - `km.md`: Khmer, document 1140029 (ERN 00421141-00421141), <https://archive.eccc.gov.kh/api/documents/1140029/download?matterId=49>
+- `fr.md`: French, document 1141723 (ERN 00421142-00421142), <https://archive.eccc.gov.kh/api/documents/1141723/download?matterId=49>
