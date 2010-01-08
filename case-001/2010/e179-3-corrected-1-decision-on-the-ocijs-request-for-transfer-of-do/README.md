@@ -1,0 +1,11 @@
+# [Corrected 1] Decision on the OCIJ's Request for transfer of documents in Case File 001 into Case File 002
+
+[កែតម្រូវ ១] សេចក្តីសម្រេចលើសំណើរបស់​ការិយាល័យសហចៅក្រមស៊ើបអង្កេត​សុំផ្ទេរឯកសារនានា ដែលមាននៅក្នុងសំណុំរឿងលេខ០០១​ ចូលទៅក្នុងសំណុំរឿងលេខ០០២
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Trial Chamber
+- Case file: CF001
+- Document number: E179/3
+- Kind: Decision
+- Date: 2010-01-08 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 988959 (ERN 00424784-00424785), <https://archive.eccc.gov.kh/api/documents/988959/download?matterId=49>
