@@ -1,0 +1,11 @@
+# [Corrected 1] Order on Ieng Sary's 10th and 12th requests for investigative actions
+
+[កែតម្រូវ ១] ដីកាសម្រេចលើសំណើសុំបំពេញកិច្ចស៊ើបសួរទី១០ និង ទី១២ របស់អៀង សារី
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Office of the Co-Investigating Judges
+- Case file: CF002
+- Document number: D261/2
+- Kind: Order
+- Date: 2010-01-13 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 2330660 (ERN 00426650-00426654), <https://archive.eccc.gov.kh/api/documents/2330660/download?matterId=49>
