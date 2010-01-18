@@ -1,0 +1,235 @@
+00429453
+ព
+mf
+Due/a/s
+[ASNT
+AS RAST)
+ជាតិ
+សាសនា[HVS ONS
+Kingdom of Cambodia
+Nation Religion King
+NARS
+អង្គជំនុំជម្រ្រះខិសាមញ្ញក្លងតុលាការកម្ពជា
+.
+រី
+,
+រ
+ORIGINAL DOCUMENT/DOCUMENT ORIGINA
+Extraordinary Chambers in the
+we
+CourtofCambodia ន
+យ...--nn
+Velo.
+ការិយាល័យសហេចាក្រមេស៊ីបអង្កេត
+ម៉ោង(Timeleure) tcc
+essesCinee
+6 Oe
+Office of the Co-Investigating Judges
+at:
+ogi Case Fils Officor/Lagent chase;
+Bureau des Co-juges d’instruction
+Oa CeCe
+SOON. Bag ;
+សំណុំរឿងព្រហ្មទណ្ឌ
+េសចក្តីសប្រេចទទួលស្តាល់េមធាវី
+Criminal Case File /Dossier pénal
+លេខ/ស0ះ
+002/14-08-2006
+Lawyer’s Recognition Decision
+០:
+“Ud-
++»
++
++
+rye
+.
+Decision d’accréditation d’avocat
+លេខេស៊ើបសួរInvestigation/Instruction
+លេខ/៤0: 002/19-09-2007-ECCC-OCIJ
+We, You Bunleng (យួប៊ុ
+នឡេង) and Marcel Lemonde, Co-Investigating Judges of the Extraordinary
+Chambers in the Courts of Cambodia (the “ECCC’”),
+Noting the Law on the establishment of the Extraordinary Chambers in the Courts of Cambodia,
+dated 27 October 2004 (the “ECCC Law’),
+-
+Noting Rule 23 of the ECCC Internal Rules,
+Noting the ongoing judicial investigation against NUON Chea (នួនជា) and others, relating to
+charges of Crimes against humanity and Grave breaches of the Geneva Convention dated 12
+August 1949, offences defined and punishable under Articles 5, 6, 29 (new) and 39 (new) of the
+ECCC Law;
+-
+Noting the designation byi Party on December 18, 2009, of
+DURAND Isabelle, duly admitted to the list of lawyers willing to represent victims before the
+ECCC, as his co-lawyers; and the lawyers’ acceptance, dated December 18, 2009
+Hereby
+accredit and recognize DURAND
+Isabelle
+as
+the co-lawyers of the above-mentioned Civil
+Party,
+as well as any other civil parties who may eee thom
+in the futurefar.the purposes of the
+ក
+es,
+ae
+judicial investigation before the ECCC,
+<A
+CERTIFIED COPVICOPIE= CERTIFIEE CONFORME|
+អង្គជំនុំជម្រះវិសាមញ្ញក្នុងគុណការកម្ពុជាមានទីតាំងស្ថិតនៅ
+ផ្ដូវ
+ផ្ល
+ខ្លែកុំកវេថនម្រក់ៃល្ហខ់៥ធ៉ុង០ព្រទគ្រាព័វ្ងៃគ្នេទ័អ៌ជុវំបនពង
+ទូរស័ព្ទលេខ+៨៥៥វប)២៣ព១៨ន័៥១ទូរសាលេខ+៨៥៥រវ៉ី
+០)ឲូ៣Baddeas he
+Oo
+V5 C0
+Extraordinary Chambersin the Courts of Cambodia, NationB! Read a.Choai
+hos Dangk ve Phrvorkហក"
+* err’ **"****"*"*
+Mail Po Box 71, Phnom Penh Tel:+855(0)23 218914 Fax:
+4855(0) 23 218941.
+Chambres extraordinaires au sein des tribunaux cambodgiers,
+Raute nationaler4,ARRANGE
+haa. Panokon, PhnomPenh ah argé
+Boite postale 71, Phnom Penh. Tet: +855(0)23 218914 Fax:F $55(0F S921
+nes.
+9
+RE.
+CELA...
+i
+:: .::-
+Fy
+cape wae
+A
+Ml
+aeND
+atin
+coat -="«-«««
+-- ee <=- * :-
+00429454
+aft Dade/gl/(
+and note that the following rights and obligations apply
+as
+a result of designation
+as
+a Civil Party
+lawyer:
+-
+Participation in the judicial investigation: You are authorised to represent your client during
+his or her participation in the proceedings, as provided in the ECCC Internal Rules
+;
+-
+Access to the case file: You have the right to examine and make copies of the original case file
+of the judicial investigation to which your client is a party, as well as the paper and electronic
+copies thereof, during working days and subject to the requirements of the proper functioning of
+the ECCC. This access may be arranged with the assistance of the Victims Unit or the Case File
+Officer, but remains under the overall supervision of the competent Greffiers,
+as appropriate;
+Within reason, you may make, or request, copies of documents contained in the case file and
+take them to discuss with your client, but you must not hand over such copies to your client or
+to any other person;
+-
+Professional and Judicial Confidentiality: Through your client’s participation as a Civil Party,
+both you and your client will have access to confidential information contained in the case file.
+Only the ECCC Judges and Prosecutors can decide to make such information public. You are
+bound by the confidentiality of the Judicial investigation and your own professional rules not to
+disclose any information that you have gained from consulting the case file.
+-
+Filing of documents:
+Once
+your client has been recognized
+as
+a
+Civil Party,
+all
+official
+documents must be filed through the Case File Officer, as set out in the Practice Direction on
+Filing of Documents; You will receive electronic notification of documents placed on the case
+file, and you should provide an email address to the OCIJ greffiers for this purpose; Service of a
+hard copy will only be possible where you do not have access to email;
+Rules and practice directions relating to Civil Party participation before the ECCC can be consulted and
+downloaded from the Victims Unit web page (http://www.eccc.gov.kh/). If you need any further advice
+concerning the representation of your client in ECCC proceedings, please contact the Victims Unit.
+Dated the 18" day of January 2010 in Phnom Penh
+សហរចៅត្របេស៊ីបអង្កេត
+យបនudges
+វារីainsteaetion
+7
+LN
+ne
+4“
+os
+otearteaan
+TI SEL TAS
+bey
+អង្គជិន្មុំជម្រះវិសាមញ្ញុក្នុងតុលាការកម្ពុជាមានទីតាំងស្លិតនៅផ្នូវជាតិលេខ៤សង្កាត់ចោមចៅens ដង្កោក្រុងភ្នំពេញប្រអប់សំបុត្រលេខ៧១
+ទូរស័ព្ទលេខ+៨៥៩៥វីជ)២៣២១៨ខ័៥១ទូរលាលេខ“+Geatoyem ព២១៨៩៤៦។
+Extraordinary Chambersin the Courts of Cambodia, National Road 4, Choam Chao, Dangkoa Phnom Penh
+Mail Po Box 71, Phnom Penh Tel:+855(0)23 218914 Fax: +855(0) 23 21894].
+Chambres extraordinaires au sein des tribunaux cambodgiens, Route nationale 4, Choam Chao, Dangkoa, Phnom Penh
+Boite postale 71, Phnom Penh. Tel: +855(0)23 218914 Fax: +855(0) 23 218941.
+00429455
+D214)
+so
+Wp.
+....
+..
+‹.
+.
+.
+.. -
+.
+. -
+-
+- -
+--
+-
+-
+-
+-
+-
+-
+- -
+‹
+-
+-
+-
+-
+-
+- -
+‹
+-
+-
+- -
+-
+-
+-
+-
+- ‹
+‹
++
+-
+-
+›
+- -
+-
+-
+-
+-
+-
+- ,
+have
+served
+this
+Decision
+0........................
+on
++. ....-.......›-.‹-.‹.------ the........... day of
+Received by
+Delivered by
+Signature
+Signature
+អង្គជំនុំជម្រុះវិសាមញ្ញក្នុងតុលាការកម្ពុជាមានទីតាំងស្លំតនៅផ្គវជាតិលេខ៤សង្កាត់ចោមចៅខណ្ឌដង្កោក្រងភ្នំពេញប្រអប់សំបុត្រលេខ៧១
+ទូរស័ព្ទលើខ+Gaa(dam ២១៨៩៥១ទូរសាលេខ+Gaato)am ២១៨៩៤៦។
+Extraordinary Chambers in the Courts of Cambodia, National Road 4, Choam Chao, Dangkoa Phnom Penh
+Mail Po Box 71, Phnom Penh Tel:+855(0)23 218914 Fax: +855(0) 23 218941.
