@@ -1,0 +1,11 @@
+# [REDACTED] [Corrected 1] Order on Inadmissibility of Civil Party Application
+
+[កោសលុប] ដីកាសម្រេចមិនទួលយកសំណើសុំតាំងខ្លួនជាដើមបណ្តឹងរដ្ឋប្បវេណី
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Office of the Co-Investigating Judges
+- Case file: CF002
+- Document number: D364
+- Kind: Order
+- Date: 2010-02-23 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 2300459 (ERN 00490619-00490621), <https://archive.eccc.gov.kh/api/documents/2300459/download?matterId=49>
