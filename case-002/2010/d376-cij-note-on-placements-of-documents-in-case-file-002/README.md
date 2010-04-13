@@ -1,0 +1,11 @@
+# CIJ' Note on placements of documents in Case File 002
+
+ដីកាសម្រេចដាក់ឯកសារចូលក្នុងសំណុំរឿងលេខ ០០២
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Office of the Co-Investigating Judges
+- Case file: CF002
+- Document number: D376
+- Kind: Order
+- Date: 2010-04-13 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 2328867 (ERN 00498171-00498172), <https://archive.eccc.gov.kh/api/documents/2328867/download?matterId=49>
