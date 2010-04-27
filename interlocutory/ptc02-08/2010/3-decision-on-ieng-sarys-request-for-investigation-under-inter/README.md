@@ -9,3 +9,4 @@
 - Date: 2010-04-27 (document date recorded in the ECCC case file)
 
 - `en.md`: English, document 2683001 (ERN 00507660-00507675), <https://archive.eccc.gov.kh/api/documents/2683001/download?matterId=49>
+- `km.md`: Khmer, document 2682532 (ERN 00507676-00507697), <https://archive.eccc.gov.kh/api/documents/2682532/download?matterId=49>
