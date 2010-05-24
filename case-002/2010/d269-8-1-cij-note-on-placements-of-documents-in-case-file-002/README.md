@@ -1,0 +1,11 @@
+# CIJ' Note on placements of documents in Case File 002
+
+ដីកាសម្រេចដាក់ឯកសារចូលក្នុងសំណុំរឿងលេខ ០០២
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Office of the Co-Investigating Judges
+- Case file: CF002
+- Document number: D269/8/1
+- Kind: Order
+- Date: 2010-05-24 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 2332138 (ERN 00519898-00519899), <https://archive.eccc.gov.kh/api/documents/2332138/download?matterId=49>
