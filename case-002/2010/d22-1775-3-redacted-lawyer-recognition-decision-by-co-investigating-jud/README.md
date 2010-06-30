@@ -1,0 +1,11 @@
+# [REDACTED] Lawyer recognition decision by Co-Investigating Judges for Nicole DUMAS
+
+[កោសលុប] សេចក្តីសម្រេចទទួលស្គាល់មេធាវីដោយសហចៅក្រមស៊ើបអង្កេត Nicole DUMAS
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Office of the Co-Investigating Judges
+- Case file: CF002
+- Document number: D22/1775/3
+- Kind: Decision
+- Date: 2010-06-30 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 2490808 (ERN 00543563-00543565), <https://archive.eccc.gov.kh/api/documents/2490808/download?matterId=49>
