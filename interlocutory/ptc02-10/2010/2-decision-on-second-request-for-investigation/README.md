@@ -1,0 +1,11 @@
+# Decision on second request for investigation
+
+សេចក្តីសម្រេចលើសំណើលើកទី២សុំបំពេញកិច្ចស៊ើបសួរ
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Pre-Trial Chamber
+- Case file: Interlocutory PTC02(10)
+- Document number: 2
+- Kind: Decision
+- Date: 2010-07-16 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 2682738 (ERN 00561378-00561380), <https://archive.eccc.gov.kh/api/documents/2682738/download?matterId=49>
