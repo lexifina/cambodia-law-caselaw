@@ -1,0 +1,11 @@
+# [Corrected 1] [REDACTED] Judgement
+
+[កែតម្រូវ ១] [កោសលុប] សាលក្រម
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Trial Chamber
+- Case file: CF001
+- Document number: E188
+- Kind: Judgment
+- Date: 2010-07-26 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 987500 (ERN 00572517-00572797), <https://archive.eccc.gov.kh/api/documents/987500/download?matterId=49>
