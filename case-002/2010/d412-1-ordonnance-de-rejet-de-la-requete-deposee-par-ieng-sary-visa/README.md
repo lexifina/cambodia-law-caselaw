@@ -1,0 +1,11 @@
+# Ordonnance de rejet de la requête déposée par Ieng Sary visant la suspension de l’instruction
+
+ដីកាសម្រេចបដិសេធពាក្យសុំធ្វើឡើងដោយ អៀង សារី  ចង់ឲ្យមានការផ្អាកការស៊ើបសួរ
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Office of the Co-Investigating Judges
+- Case file: CF002
+- Document number: D412/1
+- Kind: Order
+- Date: 2010-09-14 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 2330639 (ERN 00609619-00609622), <https://archive.eccc.gov.kh/api/documents/2330639/download?matterId=49>
