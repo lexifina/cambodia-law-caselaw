@@ -1,0 +1,11 @@
+# Order On Admissibility of Civil Party Applicants From Current Residents Of Siem Reap Province
+
+ដីកាសម្រេចស្តីពីការទទួលយកពាក្យសុំតាំងខ្លួនជាដើមបណ្តឹងរដ្ឋប្បវេណីដែលមានអាស័យដ្ឋាននៅក្នុងខេត្តសៀមរាប
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Office of the Co-Investigating Judges
+- Case file: CF002
+- Document number: D424
+- Kind: Order
+- Date: 2010-09-15 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 1143733 (ERN 00603246-00603256), <https://archive.eccc.gov.kh/api/documents/1143733/download?matterId=49>
