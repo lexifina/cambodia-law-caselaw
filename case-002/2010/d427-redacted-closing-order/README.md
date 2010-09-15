@@ -1,0 +1,11 @@
+# [REDACTED] Closing order
+
+[កោសលុប] ដីកាដំណោះស្រាយ
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Office of the Co-Investigating Judges
+- Case file: CF002
+- Document number: D427
+- Kind: Order
+- Date: 2010-09-15 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 2425866 (ERN 00604508-00604909), <https://archive.eccc.gov.kh/api/documents/2425866/download?matterId=49>
