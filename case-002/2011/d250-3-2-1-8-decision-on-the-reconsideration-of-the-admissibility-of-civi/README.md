@@ -1,0 +1,11 @@
+# Decision on the reconsideration of the admissibility of civil party applications
+
+សាលដីកាសម្រេចអំពីការពិចារណាសារជាថ្មីឡើងវិញ អំពីការទទួលយកពាក្យសុំតាំងខ្លួនជាដើមបណ្តឹងរដ្ឋប្បវេណី
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Pre-Trial Chamber
+- Case file: CF002
+- Document number: D250/3/2/1/8
+- Kind: Decision
+- Date: 2011-01-07 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 1139800 (ERN 00711547-00711557), <https://archive.eccc.gov.kh/api/documents/1139800/download?matterId=49>
