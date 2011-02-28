@@ -1,0 +1,11 @@
+# Trial Chamber’s disposition of requests for extension of deadlines (E9/7 and E9/4/9)
+
+សេចក្តីសម្រេចរបស់អង្គជំនុំជម្រះលើសំណើសុំពន្យារពេលដើម្បីដាក់ការជំទាស់ ទៅលើសាក្សី ដើមបណ្តឹងរដ្ឋប្បវេណី និងអ្នកជំនាញ (E9/7 និង E9/4/9)
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Trial Chamber
+- Case file: CF002
+- Document number: E9/7/1
+- Kind: Decision
+- Date: 2011-02-28 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 1056642 (ERN 00648637-00648637), <https://archive.eccc.gov.kh/api/documents/1056642/download?matterId=49>
