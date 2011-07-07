@@ -1,0 +1,11 @@
+# Note on the Placement of Documents from Case File 002 on Case File 004
+
+ដីកាសម្រេចស្តីពីការដាក់ឯកសារសំណុំរឿង ០០២ចូលក្នុងសំណុំរឿង០០៤
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Office of the Co-Investigating Judges
+- Case file: CF004
+- Document number: D34
+- Kind: Decision
+- Date: 2011-07-07 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 1206157 (ERN 00712088-00712089), <https://archive.eccc.gov.kh/api/documents/1206157/download?matterId=49>
