@@ -1,0 +1,86 @@
+00727200
+Declasified
+to
+Public
+17
+September
+2021
+ព្រះឧជាណាបក្រកម្ពុជា
+សៈ
+ក
+ជាតិ
+សាសនាព្រះមហាក្យ្សគ្រ
+Royaume du Cambodge
+Nation Religion Roi
+អង្គជំនុំជប្រះ@សាមញ្ញក្លុងគុលាការកម្ពុជា
+Chambres Extraordinaires au sein
+des Tribunaux Cambodgiens
+ការិយាល័យសហរេចាក្រមេស៊ី
+ើបអរង្គេត
+Office of the Co-Investigating Judges
+Bureau des Co-juges d’instruction
+សំណុំ
+រឿងព្រហ្មទណ្ឌ
+Criminal Case File /Dossier pénal
+លេខ/ស0០: 004/20-11-2008
+៖សចក្តសម្រេចរេផ្ធ្ទរសទ្ធ
+&3
+&
+យ
+Power Delegation Decision
+=
+Décision de délégation
+EDEL BES5/Investigation/Instruction
+លេខ/ស0០: 004/07-09-2009-ECCC/OCLY
+យើងយូ
+ប៊ុ
+នឡេងនិងSiegfried BLUNK សហចៅក្រមស៊ើបអង្កេតនៃអង្គជំនុំជម្រះវិសាមញ្ញក្នង
+តុលាការកម្ពុជា
+បានឃើញច្បាប់ស្តឺពីការបង្កើតអង្គជំនុំជម្រះវិសាមញ្ញចុះថ្ងៃទី២៧ខែតុលាឆ្នាំ២០០៤
+បានឃើញវិធាន១៤នៃវិធានផ្ទៃក្នុងនៃអង្គជំនុំជម្រះវិសាមញ្ញ
+បានឃើញនីកាសន្និដ្ឋានបញ្ជូនរឿងឲ្យស៊ើបស្ទរទី៣របស់សហព្រះរាជអាជ្ញាចុះថ្ងៃទី២០ខែវិច្ឆិកាឆ្នាំ២០០៨
+ដោយលោកសហចៅក្រមស៊ើបអង្កេតយូ
+ប៊ុ
+នឡេងមានធុរៈ
+សម្រច
+ផ្ទេរភារកិច្ចទៅលោកសហចៅក្រមស៊ើបអង្កេតSiegfried BLUNK ឲ្យស្នរយកចម្អើយសាក្សី
+ឈ្មោះឃ
+ម៉ុត
+(KHOR Mot)
+ឡាចគា(LACH Kea) ប៉ានAit (PAN ០២02) ប៉ាន់
+ធី
+(PANN Thy) ទួចភាន
+(TOUCH Phean) យ៉ាន់
+ចាន់រ៉ុ
+(YANN Chanrom) យ៉ែមគិមរស់
+(YEM Kimruos) ចាប់ពីថ្ងៃទីថ្ងៃទី១៧
+ដល់ថ្ងៃទី១៩ខែសីហាឆ្នាំ២០១១តែម្លាក់ឯងក្នុងងាមសហចៅក្រមស៊ើបអង្កេតនៃអង្គជំនុំជម្រះវិសាមញ្ញ។
+ORIGINAL DOCUMENT/DOCUMENT ORIGINAL
+.
+ថ្ងៃgh
+ទទូល(Date of recaiptidate de reception):
+ឯកសារេដីម
+/.,...:....«../...«.-..ខ៩០«//.:›-
+ម៉ោង(Time/Heure):.
+AA:AVY
+Co
+មី
+ទទូលបនុកសំណុំរឿងcoe
+ile Officer/L'a
+gent
+chart
+យBe
+ន្ម
+du dossier:
+QA,
+o_o
+> ប
+2
+.- (
+អង្គជំនុំជម្រះវិសាមញ្ញក្នុងតុលាការកម្ពុជាមានទីតាំងស្លិតនៅផ្គូវជាតិលេខ៤សង្កាត់ចោមចៅ
+8
+ទូរស័ព្ទលេខ-+៨៥៥(០)២៣២១៨៩១ទូរសាលេខ៤៨៥៥០)២៣ព១៨៩៤១។
+Extraordinary Chambersin the Courts.of Cambodia, National Road 4, Choam Chao, Dangkoa ៤៩
+Mail Po Box 71, Phnom Penh Tel:+855(0)23 218914 Fax: +855(0) 23 218941.
+Chambres extraordinaires au sein des tribunaux cambodgiens, Route nationale 4, Choam Chao, Dangkoa, Phnom Penh
+Boite postale 71, Phnom Penh. Tel: +855(0)23 218914 Fax: +855(0) 23 218941.
