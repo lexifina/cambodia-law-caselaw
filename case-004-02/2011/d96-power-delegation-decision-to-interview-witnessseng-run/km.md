@@ -1,0 +1,99 @@
+00743567
+Declassified to Public
+4
+24 September 2021
+នព្រ្រះរាជាណាចក្រកម្ពជា
+|
+ក
+A
++ \
+3
+meinTD56
+៩
+AR -
+ជាតិ
+សាសនាព្រះមហាក្សត្រ
+\សះ
+2យ
+Royaume du Cambodge
+Nation Religion Roi
+Sires
+ជា
+Co
+ឯកសារដីច
+អង្គជនុជប្រះខិសាមញ្ញក្លុងតុលាការកម្ពុ
+ORIGINAL DOCUMENT/DOCUMENT ORIGINAL
+Chambres Extraordinaires au sein
+ថ្ងៃខែ
+ឆ្នាំ
+sgn (DateSee
+deri
+des Tribunaux Cambodgiens
+free
++
+ម៉ោង(Time/Heure)
+:.,
+A
+: 40
+ការិយាល័យសហរេចាក្រមេស៊ើបអង្កេត
+.
+មន្ត្រីទទូលបន្ទុកសំណុំរឿង[CaseAT
+chargé
+Office of the Co-Investigating Judges
+Gu dossier:
+*+»%+
+Bureau des Co-juges d’instruction
+សេបក្តីសម្រេចរផ្ធរសឹត្ធិ
+ចា
+&
+ជប
+សំណុំរឿងព្រហ្មទណ្ឌ
+|
+ម្
+ត
+Power Delegation Decision
+Criminal Case File /Dossier
+pénal
+.
+,
+1
+P
+Décision de délégation
+លេខ/ស0: 004/20-11-2008
+68526885654 Investigation/ Instruction
+#U18/No: 004/07-09-2009-ECCC/OCLJ
+យើងយួ
+ប៊ុ
+នឡេងនិងSiegfried BLUNK សហចៅក្រមស៊ើបអង្កេតនៃអង្គជំនុំ
+ជម្រះវិសាមញ្ញក្នុង
+តុលាការកម្ពជា
+បានឃើញច្បាប់ត្តពីការបង្កើតអង្គជំនុំ
+ជម្រះ
+វិសាមញ្ញចុះថ្ងៃទី២៧ខែតុលាឆ្នាំ២០០៤
+បានឃើញវិធានoc នៃវិធានផ្ទៃក្នងនៃអង្គជំនុំជម្រះវិសាមញ្ញ
+oa
+o
+w
+ao
+o
+បានឃើញដីកាសន្និដ្ឋានបញ្ជូនរឿងឲ្យស៊ើបសួរទី៣របស់សហព្រះរាជអាជ្ញាចុះថ្ងែទី២០ខែវិច្ឆិកាឆ្នាំ២០០៨
+ដោយលោកសហចៅក្រមស៊ើបអង្កេតយូ
+ប៊ុ
+នឡេងមានធុរៈ
+សម្រច
+ផ្ទេរភារកិច្ចទៅលោកសហចៅក្រមស៊ើបអង្កេតSiegfried BLUNK ឲ្យសួរយកចម្អើយសាក្សីឈ្មោះជួបជឿន
+(CHUOB Choeun) សេងរុន(SENG Run/Ron) សឹងលឹម(SOENG Lim) ជាភី(CHEA Phy) ឆយឡឹង
+(ញបLoeng) ឃុនសារ៉េត(KHUN Saret) ឡេងលឹម(LENG Lim) និងfis ប៉ុ
+យ(BIN Bu)
+ចាប់ពីថ្ងៃទី១៥ដល់ថ្ងៃទី១៧ខែកញ្ញាឆ្នាំ២០១១តែម្នាក់ឯងក្នងនាមសហចៅក្រមស៊ើបអង្កេតនៃអង្គជំនុំ
+ជម្រះ
+វិសាមញ្ញ។
+យូCRED
+អង្គជំនុំជម្រះវិសាមញ្ញក្នុងគុលាការកម្ពុជាមានទីតាំងស្ថិតនៅផ្លូវជាតិលេខ៤សង្កាត់ចោមចៅខណ្ឌដង្កៅ"ក្រុងfing ប្រអឺបំសំបុត្រើអិីឌុំ
+Siegfried BLUNK
+ទូរស័ព្ទលេខ+៨៥៥(០)២៣២១៨៩៥១
+ទូរសាលេខ។៨៥៥ា០)២៣២១៨៩៤១៦។
+Extraordinary Chambersin the Courts of Cambodia, National Road 4, Choam Chao, Dangkoa Phnom Penh
+Mail Po Box 71, Phnom Penh Tel: +855(0)23 218914 Fax: +855(0) 23 218941.
+Chambres extraordinaires au sein des tribunaux cambodgiens, Route nationale 4, Choam Chao, Dangkoa, Phnom Penh
+Boite postale 71, Phnom Penh. Tel: +855(0)23 218914 Fax: +855(0) 23 218941.
