@@ -1,0 +1,11 @@
+# Decision to Open an Investigation for Interference with the Administration of Justice under Internal Rules 35 of the ECCC
+
+ដីកាសម្រេចស្តីពីការបើកការស៊ើបសួរលើការជ្រៀតជ្រែកចូលក្នុងកិច្ចការតុលាការក្រោមបញ្ញត្តិនៃវិធាន៣៥ នៃវិធានផ្ទៃក្នុង អ.វ.ត.ក
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Office of the Co-Investigating Judges
+- Case file: CF004
+- Document number: D102
+- Kind: Decision
+- Date: 2011-09-22 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 1205485 (ERN 00747645-00747647), <https://archive.eccc.gov.kh/api/documents/1205485/download?matterId=49>
