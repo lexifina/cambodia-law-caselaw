@@ -1,0 +1,11 @@
+# [Corrected 2] Decision on IENG Thirith’s fitness to stand Trial
+
+[កែតម្រូវ ២] សេចក្ដីសម្រេចលើសម្បទារបស់ អៀង ធីរិទ្ធ ក្នុងការចូលរួមសវនាការ
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Trial Chamber
+- Case file: CF002
+- Document number: E138
+- Kind: Decision
+- Date: 2011-11-17 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 1065066 (ERN 00753479-00753508), <https://archive.eccc.gov.kh/api/documents/1065066/download?matterId=49>
