@@ -1,0 +1,11 @@
+# Decision on NUON Chea defence counsel misconduct
+
+សេចក្ដីសម្រេចលើកំហុសវិជ្ជាជីវៈរបស់ក្រុមមេធាវីការពារក្ដី នួន ជា
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Trial Chamber
+- Case file: CF002
+- Document number: E214
+- Kind: Decision
+- Date: 2012-06-29 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 1062848 (ERN 00821198-00821205), <https://archive.eccc.gov.kh/api/documents/1062848/download?matterId=49>
