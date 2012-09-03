@@ -1,0 +1,11 @@
+# Decision on presentation of certain documents
+
+សេចក្ដីសម្រេចស្ដីពីការបង្ហាញឯកសារជាក់លាក់មួយចំនួន
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Trial Chamber
+- Case file: CF002
+- Document number: E225
+- Kind: Decision
+- Date: 2012-09-03 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 1052344 (ERN 00836677-00836678), <https://archive.eccc.gov.kh/api/documents/1052344/download?matterId=49>
