@@ -1,0 +1,11 @@
+# [Corrected 1] Decision to Re-Classify Documents on the Case File
+
+[កែតម្រូវ ១] សេចក្តីសម្រេចធ្វើចំណាត់ថ្នាក់ប្រភេទឯកសារឡើងវិញនៅក្នុងសំណុំរឿង
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Supreme Court Chamber
+- Case file: CF001
+- Document number: F30/4
+- Kind: Decision
+- Date: 2012-10-31 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 981402 (ERN 00857687-00857689), <https://archive.eccc.gov.kh/api/documents/981402/download?matterId=49>
