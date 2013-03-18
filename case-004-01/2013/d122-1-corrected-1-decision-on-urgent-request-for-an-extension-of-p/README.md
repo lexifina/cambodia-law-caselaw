@@ -6,6 +6,7 @@
 - Case file: CF004/1
 - Document number: D122/1
 - Kind: Decision
-- Date: 2013-03-19 (document date recorded in the ECCC case file)
+- Date: 2013-03-18 (document date recorded in the ECCC case file)
 
 - `en.md`: English, document 1236330 (ERN 00893793-00893795), <https://archive.eccc.gov.kh/api/documents/1236330/download?matterId=49>
+- `km.md`: Khmer, document 1236604 (ERN 00893796-00893799), <https://archive.eccc.gov.kh/api/documents/1236604/download?matterId=49>
