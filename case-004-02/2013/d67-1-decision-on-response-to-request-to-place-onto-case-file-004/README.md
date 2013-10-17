@@ -1,0 +1,11 @@
+# Decision on Response to Request to Place onto Case File 004 DC-Cam Reports and Interviews regarding IM Chaem, YIM Tith and the Northwest Zone
+
+ដីកាសម្រេចលើការឆ្លើយតបទៅនឹងសំណើសុំដាក់របាយការណ៍ និងបទសម្ភាសន៍របស់ DC-Cam ទាក់ទងនៅនឹង អ៊ឹម ចែម យឹម ទិត និង ភូមិភាគពាយ័ព្យចូល ទៅក្នុងសំណុំរឿង ០០៤
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Office of the Co-Investigating Judges
+- Case file: CF004/2
+- Document number: D67/1
+- Kind: Decision
+- Date: 2013-10-17 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 1272332 (ERN 00952543-00952546), <https://archive.eccc.gov.kh/api/documents/1272332/download?matterId=49>
