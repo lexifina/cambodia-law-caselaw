@@ -1,0 +1,11 @@
+# Decision on Motion Requesting Permission to Submit Additional Sources
+
+សេចក្ដីសម្រេចលើសំណើសុំការអនុញ្ញាតដាក់ឯកសារបន្ថែម
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Pre-Trial Chamber
+- Case file: CF004/1
+- Document number: D121/4/1/3
+- Kind: Decision
+- Date: 2013-10-24 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 1236028 (ERN 00953387-00953388), <https://archive.eccc.gov.kh/api/documents/1236028/download?matterId=49>
