@@ -1,0 +1,136 @@
+ttUB
+Kingdom of Cambodia
+Nation Religion King
+F
+3
+Extraordinary Chambers in the Courts of Cambodia
+Chambres extraordinaires au sein des Tribunaux cambo
+Office of the Co Investigating Judges
+Bureau des Co juges d instruction
+Hi JS ffl 9SCB
+Date cf rsosfpfData cte recepfonj
+iens
+i ^
+I
+0«
+Time Heum
+Hj890nn Sfif8iUiifjti C3se Re Officer L agem
+du dossier
+Criminal Case File Dossier penal
+ttU8 No
+004 20 11 2008
+6R596fc555{^ Investigation Instruction
+ttU8 No
+004 07 09 2009 ECCC OCIJ
+Forwarding Order
+Ordonnance de soil communique
+I
+Mark B HARMON
+International Co Investigating Judge of the Extraordinary Chambers in the
+Courts of Cambodia
+the
+ECCC
+Noting the Law on the Establishment of the Extraordinary Chambers in the Courts of Cambodia dated
+21 October 2004
+Noting Rules 28 4
+55 and 12 of the ECCC Internal Rules
+the
+Internal Rules
+Noting the Third Introductory Submission dated 20 November 2008 relating to Case File 004
+l which
+was placed on the case file on 1 September 2009
+2
+Noting
+the
+Co Prosecutors
+Supplementary
+Submission
+Regarding
+Sector
+1
+Crime
+Sites
+and
+Persecution of Khmer Krom
+Noting the judicial investigation opened in relation to alleged violations of the 1956 Penal Code
+the
+Convention on the Prevention and Punishment of the Crime of Genocide
+the Geneva Conventions of
+1949 and in relation to Crimes against Humanity punishable under Articles 3
+new
+4
+5
+6 29 and 39
+1 Case File No 004 D1
+Co Prosecutors
+Third Introductory Submission 20 November 2008
+2 Case File No 004 D1
+1 Acting International Co Prosecutor s Notice ofFiling ofthe Third Introductory Submission 1
+September 2009
+3 Case File No 004 D65 Co Prosecutors Supplementary Submission Regarding Sector I Crime Sites and Persecution of
+Khmer Krom
+18 July 2011
+^
+IR tonmtri sfyiunStwatftu
+mtitj]
+fla a
+o iBcn lasers ^fhmtus
+t3aias o iam egtSSdai
+Extraordinary Chambers in the Courts of Cambodia National Road 4 Choam Chao Porsenchey Phnom Penh
+P O Box 71
+Phnom Penh Tel
+855 0 23 218914 Fax
+855 0
+23 218941
+^®6
+jfe
+i
+V
+i«IaS
+VU8
+of the ECCC Law and Articles 209
+210
+500
+501
+503
+504
+505
+506
+507 and 508 of the 1956 Penal
+Code
+Noting that on 22 February 2013
+Judges YOU Bunleng
+National CIJ
+and Mark B HARMON
+International CIJ
+signed a Written Record of Disagreement concerning inter alia this matter and
+Considering that witness KRAUCH Tim who was not set out in the list contained in Annex B to the
+Third Introductory Submission by the Co Prosecutors
+dated 20 November 2008
+referenced in the
+Case File as D1 2
+may be interviewed within the framework of the current investigation
+and that
+in
+such case
+it is foreseen that Rule 28 3
+b
+of the Internal Rules may be applied if necessary
+Hereby place the case file at the disposal of the Co Prosecutors in order for them to advise whether
+they oppose the application of Rule 28 3
+b
+of the Internal Rules to this witness and
+Request that the Co Prosecutors provide the Co Investigating Judges with their views within ten days
+of receipt of the present Order
+er2013 PhnomPenh
+International Co Investigating Judge
+Co juge d instruction international
+tnssffiawmsl
+R tonmol styntnStwBijBJ
+rotim
+Extraordinary Chambers in the Courts of Cambodia National Road 4 Choam Chao Porsenchey Phnom Penh
+P O
+Box 71
+Phnom Penh Tel
+855 0123 218914 Fax
+855 01 23 218941
