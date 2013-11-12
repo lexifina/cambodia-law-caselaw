@@ -1,0 +1,11 @@
+# Decision on Application for Annulment Pursuant to Internal Rule 76(1)
+
+សេចក្តីសម្រេចលើពាក្យសុំលុបចោលអនុលោមតាមវិធាន ៧៦(១) នៃវិធានផ្ទៃក្នុង
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Pre-Trial Chamber
+- Case file: CF004
+- Document number: D165/1
+- Kind: Decision
+- Date: 2013-11-12 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 1206531 (ERN 00961423-00961430), <https://archive.eccc.gov.kh/api/documents/1206531/download?matterId=49>
