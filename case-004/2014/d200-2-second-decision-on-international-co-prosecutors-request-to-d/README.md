@@ -1,0 +1,11 @@
+# Second Decision On International Co-Prosecutor’s Request To Disclose In Case 002/02 The Identity Of Certain Witnesses Interviewed In Case 004
+
+ដីកាសម្រេចទីពីរលើសំណើរបស់សហព្រះរាជអាជ្ញាអន្តរជាតិសុំបង្ហាញនៅក្នុងសំណុំរឿង ០០២/២ នូវអត្តសញ្ញាណរបស់សាក្សីមួយចំនួនដែលត្រូវបានស្តាប់ចម្លើយ នៅក្នុងសំណុំរឿង ០០៤
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Office of the Co-Investigating Judges
+- Case file: CF004
+- Document number: D200/2
+- Kind: Decision
+- Date: 2014-07-10 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 1206136 (ERN 00998590-00998592), <https://archive.eccc.gov.kh/api/documents/1206136/download?matterId=49>
