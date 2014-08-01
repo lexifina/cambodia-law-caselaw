@@ -1,0 +1,11 @@
+# Decision on Yim Tith’s request for the provision of four documents cited in D186/3
+
+ដីកាសម្រេចលើសំណើរបស់យឹម ទិត្យ សុំផ្តល់ឯកសារចំនួនបួនដែលបាន ដកស្រង់នៅក្នុងឯកសារ D186/3
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Office of the Co-Investigating Judges
+- Case file: CF004
+- Document number: D186/3/3
+- Kind: Decision
+- Date: 2014-08-01 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 1206557 (ERN 01003912-01003915), <https://archive.eccc.gov.kh/api/documents/1206557/download?matterId=49>
