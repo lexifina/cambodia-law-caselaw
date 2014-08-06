@@ -1,0 +1,11 @@
+# Order To Reclassify Documents From Strictly Confidential To Confidential
+
+ដីកាសម្រេចធ្វើចំណាត់ថ្នាក់ឯកសារឡើងវិញពីសម្ងាត់បំផុតទៅសម្ងាត់
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Office of the Co-Investigating Judges
+- Case file: CF004
+- Document number: D206
+- Kind: Order
+- Date: 2014-08-06 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 1205089 (ERN 01007583-01007584), <https://archive.eccc.gov.kh/api/documents/1205089/download?matterId=49>
