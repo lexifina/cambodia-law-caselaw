@@ -1,6 +1,6 @@
 # Decision on Defence Preliminary Objection regarding Jurisdiction over the Crime Against Humanity of Deportation
 
-សេចក្តីសម្រេចលើអញ្ញត្រកម្មរបស់មេធាវីការពារក្តី ទាក់ទងនឹងយុត្តាធិការទៅលើការនិរទេស ដែលជាឧក្រិដ្ឋកម្មប្រឆាំងនឹងមនុស្សជាតិ
+[កែតម្រូវ ១] សេចក្តីសម្រេចលើអញ្ញត្រកម្មរបស់មេធាវីការពារក្តី ទាក់ទងនឹងយុត្តាធិការទៅលើការនិរទេស ដែលជាឧក្រិដ្ឋកម្មប្រឆាំងនឹងមនុស្សជាតិ
 
 - Court: Extraordinary Chambers in the Courts of Cambodia, Trial Chamber
 - Case file: CF002
@@ -9,3 +9,4 @@
 - Date: 2014-09-29 (document date recorded in the ECCC case file)
 
 - `en.md`: English, document 1060923 (ERN 01027677-01027681), <https://archive.eccc.gov.kh/api/documents/1060923/download?matterId=49>
+- `km.md`: Khmer, document 1052888 (ERN 01027688-01027693), <https://archive.eccc.gov.kh/api/documents/1052888/download?matterId=49>
