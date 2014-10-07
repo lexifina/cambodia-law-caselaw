@@ -1,0 +1,11 @@
+# Decision on the office of the Co-prosecutor’s procedural request
+
+សេចក្តីសម្រេចលើសំណើផ្នែកនីតិវិធីរបស់ការិយាល័យសហព្រះរាជអាជ្ញា
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Trial Chamber
+- Case file: CF002
+- Document number: E314/7/1
+- Kind: Decision
+- Date: 2014-10-07 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 1059930 (ERN 01029599-01029601), <https://archive.eccc.gov.kh/api/documents/1059930/download?matterId=49>
