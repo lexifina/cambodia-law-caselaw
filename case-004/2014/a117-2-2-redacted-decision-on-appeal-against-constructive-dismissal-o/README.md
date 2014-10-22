@@ -1,0 +1,11 @@
+# [REDACTED] Decision on Appeal Against Constructive Dismissal of [Redacted] Fourth Request for Investigative Action
+
+[កោសលុប] សាលដីកាសម្រេចលើបណ្តឹងឧទ្ធរណ៏ប្រឆាំងនឹងការបដិសេធតាមការសន្មតលើសំណើលើកទីបួនរបស់ [កោសលុប] សុំបំពេញកិច្ចស៊ើបសួរ
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Pre-Trial Chamber
+- Case file: CF004
+- Document number: A117/2/2
+- Kind: Decision
+- Date: 2014-10-22 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 1205320 (ERN 01032278-01032282), <https://archive.eccc.gov.kh/api/documents/1205320/download?matterId=49>
