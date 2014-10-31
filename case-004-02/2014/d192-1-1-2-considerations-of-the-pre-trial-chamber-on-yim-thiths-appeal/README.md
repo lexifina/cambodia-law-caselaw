@@ -1,6 +1,6 @@
 # Considerations of the Pre-Trial chamber on Yim Thith’s Appeals against the international Co-investigating Judge’s decisions denying his requests to access the case file and to take part in the investigation
 
-ការពិចារណារបស់អង្គបុរេជំនុំជម្រះលើបណ្តឹងឧទ្ធរណ៍របស់ យឹម ទិត្យ ប្រឆាំងនឹងដីកាសម្រេចរបស់សហចៅក្រមស៊ើបអង្កេតអន្តរជាតិ បដិសេធសំណើរបស់គាត់សុំចូលពិនិត្យមើលសំណុំរឿង និងចូលរួមក្នុងកិច្ចស៊ើបសួរ
+[កោសលុប] ការពិចារណារបស់អង្គបុរេជំនុំជម្រះលើបណ្តឹងឧទ្ធរណ៍របស់ ប្រឆាំងនឹងដីកាសម្រេចរបស់សហចៅក្រមស៊ើបអង្កេតអន្តរជាតិ បដិសេធសំណើរបស់គាត់សុំចូលពិនិត្យមើលសំណុំរឿង និងចូលរួមក្នុងកិច្ចស៊ើបសួរ
 
 - Court: Extraordinary Chambers in the Courts of Cambodia, Pre-Trial Chamber
 - Case file: CF004/2
@@ -9,3 +9,4 @@
 - Date: 2014-10-31 (document date recorded in the ECCC case file)
 
 - `en.md`: English, document 1272280 (ERN 01034432-01034446), <https://archive.eccc.gov.kh/api/documents/1272280/download?matterId=49>
+- `km.md`: Khmer, document 1271761 (ERN 01034447-01034468), <https://archive.eccc.gov.kh/api/documents/1271761/download?matterId=49>
