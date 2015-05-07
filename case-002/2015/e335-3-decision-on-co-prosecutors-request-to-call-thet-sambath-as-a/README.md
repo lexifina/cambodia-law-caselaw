@@ -9,3 +9,4 @@
 - Date: 2015-05-07 (document date recorded in the ECCC case file)
 
 - `en.md`: English, document 1060070 (ERN 01095288-01095291), <https://archive.eccc.gov.kh/api/documents/1060070/download?matterId=49>
+- `km.md`: Khmer, document 1064251 (ERN 01095297-01095301), <https://archive.eccc.gov.kh/api/documents/1064251/download?matterId=49>
