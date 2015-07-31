@@ -1,0 +1,11 @@
+# Partial Decision On The International Co-Prosecutor's Disclosure Request D193/29
+
+ដីកាសម្រេចផ្នែកខ្លះលើសំណើD193/29 របស់សហព្រះរាជអាជ្ញាអន្តរជាតិសុំដាក់បង្ហាញឯកសារ
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Office of the Co-Investigating Judges
+- Case file: CF004
+- Document number: D193/30
+- Kind: Decision
+- Date: 2015-07-31 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 1204902 (ERN 01122891-01122896), <https://archive.eccc.gov.kh/api/documents/1204902/download?matterId=49>
