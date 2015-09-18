@@ -1,0 +1,11 @@
+# Decision on designation of 2-TCE-95
+
+សេចក្តីសម្រេចស្តីពីការតែងតាំងអ្នកជំនាញដែលមានរហស្សនាម 2-TCE-95
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Trial Chamber
+- Case file: CF002
+- Document number: E367
+- Kind: Decision
+- Date: 2015-09-18 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 1049673 (ERN 01146398-01146404), <https://archive.eccc.gov.kh/api/documents/1049673/download?matterId=49>
