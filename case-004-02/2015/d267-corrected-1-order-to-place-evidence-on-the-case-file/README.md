@@ -1,6 +1,6 @@
 # [Corrected 1] Order to place evidence on the case file
 
-[កែតម្រូវ ១] ដីកាបង្គាប់ឲ្យដាក់ភ័ស្តុតាងទៅក្នុងសំណុំរឿង
+ដីកាបង្គាប់ឲ្យដាក់ភ័ស្តុតាងទៅក្នុងសំណុំរឿង
 
 - Court: Extraordinary Chambers in the Courts of Cambodia, Office of the Co-Investigating Judges
 - Case file: CF004/2
@@ -9,3 +9,4 @@
 - Date: 2015-09-22 (document date recorded in the ECCC case file)
 
 - `en.md`: English, document 1272539 (ERN 01149925-01149926), <https://archive.eccc.gov.kh/api/documents/1272539/download?matterId=49>
+- `km.md`: Khmer, document 1271629 (ERN 01172559-01172560), <https://archive.eccc.gov.kh/api/documents/1271629/download?matterId=49>
