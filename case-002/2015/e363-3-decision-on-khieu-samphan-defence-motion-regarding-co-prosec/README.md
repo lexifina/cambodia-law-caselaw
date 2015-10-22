@@ -1,0 +1,11 @@
+# Decision on Khieu Samphan defence motion regarding Co-Prosecutors’ disclosure obligations
+
+សេចក្តីសម្រេចលើសំណើរបស់មេធាវីការពារក្តីខៀវ សំផន ពាក់ព័ន្ធនឹងកាតព្វកិច្ចដាក់បង្ហាញឯកសាររបស់សហព្រះរាជអាជ្ញា
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Trial Chamber
+- Case file: CF002
+- Document number: E363/3
+- Kind: Decision
+- Date: 2015-10-22 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 1048066 (ERN 01157623-01157641), <https://archive.eccc.gov.kh/api/documents/1048066/download?matterId=49>
