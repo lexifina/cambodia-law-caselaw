@@ -6,6 +6,7 @@
 - Case file: CF004/2
 - Document number: D289
 - Kind: Decision
-- Date: 2016-01-11 (document date recorded in the ECCC case file)
+- Date: 2016-01-05 (document date recorded in the ECCC case file)
 
 - `en.md`: English, document 1271763 (ERN 01187669-01187672), <https://archive.eccc.gov.kh/api/documents/1271763/download?matterId=49>
+- `km.md`: Khmer, document 1272584 (ERN 01218135-01218140), <https://archive.eccc.gov.kh/api/documents/1272584/download?matterId=49>
