@@ -1,0 +1,11 @@
+# Order on the Assignment of Lawyers for Civil Party Applicants
+
+ដីកាសម្រេចចាត់តាំងមេធាវីតំណាងអ្នកដាក់ពាក្យសុំតាំងខ្លួនជាដើមបណ្តឹងរដ្ឋប្បវេណី
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Office of the Co-Investigating Judges
+- Case file: CF004/1
+- Document number: D291
+- Kind: Order
+- Date: 2016-01-20 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 1236308 (ERN 01193720-01193722), <https://archive.eccc.gov.kh/api/documents/1236308/download?matterId=49>
