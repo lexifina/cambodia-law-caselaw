@@ -1,0 +1,11 @@
+# [Redacted] Considerations on Appeal Against Co-Investigating Judge Harmon’s Decision to Charge In Absentia
+
+[កោសលុប] សេចក្តីពិចារណាលើបណ្តឹងឧទ្ធរណ៍របស់ ប្រឆាំងនឹងដីការបស់សហចៅក្រមស៊ើបអង្កេត Harmon ដែលសម្រេចដាក់ ឲ្យស្ថិតក្រោមការពិនិត្យដោយកំបាំងមុខ
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Pre-Trial Chamber
+- Case file: CF003
+- Document number: D128/1/9
+- Kind: Decision
+- Date: 2016-03-30 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 1167382 (ERN 01220318-01220358), <https://archive.eccc.gov.kh/api/documents/1167382/download?matterId=49>
