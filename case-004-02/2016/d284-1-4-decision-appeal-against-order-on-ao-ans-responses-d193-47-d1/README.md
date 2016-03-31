@@ -1,6 +1,6 @@
 # Decision Appeal Against Order on AO An’s Responses D193/47, D193/49, D193/51, D193/53, D193/56 and D193/60
 
-សាលដីកាលើបណ្តឹងឧទ្ធរណ៍របស់ អោ អាន ជំទាស់នឹងដីកាសម្រេចលើឯកសារចម្លើយតបឯកសារ D193/47, D193/49, D193/51, D193/53, D193/56 និង D193/60
+[កោសលុប] សាលដីកាលើបណ្តឹងឧទ្ធរណ៍របស់ ជំទាស់នឹងដីកាសម្រេចលើឯកសារចម្លើយតបឯកសារ D193/47, D193/49, D193/51, D193/53, D193/56 និង D193/60
 
 - Court: Extraordinary Chambers in the Courts of Cambodia, Pre-Trial Chamber
 - Case file: CF004/2
@@ -10,3 +10,4 @@
 
 - `en.md`: English, document 1272612 (ERN 01220657-01220665), <https://archive.eccc.gov.kh/api/documents/1272612/download?matterId=49>
 - `km.md`: Khmer, document 1272599 (ERN 01220676-01220688), <https://archive.eccc.gov.kh/api/documents/1272599/download?matterId=49>
+- `fr.md`: French, document 1271978 (ERN 01220666-01220675), <https://archive.eccc.gov.kh/api/documents/1271978/download?matterId=49>
