@@ -9,3 +9,4 @@
 - Date: 2016-04-26 (document date recorded in the ECCC case file)
 
 - `en.md`: English, document 1205966 (ERN 01235276-01235280), <https://archive.eccc.gov.kh/api/documents/1205966/download?matterId=49>
+- `km.md`: Khmer, document 1205965 (ERN 01241330-01241338), <https://archive.eccc.gov.kh/api/documents/1205965/download?matterId=49>
