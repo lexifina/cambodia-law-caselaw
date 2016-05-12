@@ -1,0 +1,11 @@
+# Decision on YTM Tith’s Urgent Request for a Stay of Execution of Decision D193/69
+
+ដីកាសម្រេចលើសំណើបន្ទាន់របស់ យឹម ទិត្យ សុំផ្អាកការអនុវត្តដីកាសម្រេចឯកសារ D193/69
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Trial Chamber
+- Case file: CF002
+- Document number: E319/48.4
+- Kind: Decision
+- Date: 2016-05-12 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 2301933 (ERN 01240536-01240539), <https://archive.eccc.gov.kh/api/documents/2301933/download?matterId=49>
