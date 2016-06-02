@@ -1,0 +1,11 @@
+# Decision on Defence rule 87(4) requests for Admission into Evidence of 23 documents relevant to Testimony of 2-TCE-88
+
+សេចក្តីសម្រេចលើសំណើរបស់មេធាវីការពារក្តី អនុលោមតាមវិធាន ៨៧(៤) នៃវិធានផ្ទៃក្នុង សុំឲ្យទទួលយកឯកសារចំនួន ២៣ ពាក់ព័ន្ធនឹងសក្ខីកម្មរបស់ 2-TCE-88
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Trial Chamber
+- Case file: CF002
+- Document number: E387/3
+- Kind: Decision
+- Date: 2016-06-02 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 1044999 (ERN 01248020-01248032), <https://archive.eccc.gov.kh/api/documents/1044999/download?matterId=49>
