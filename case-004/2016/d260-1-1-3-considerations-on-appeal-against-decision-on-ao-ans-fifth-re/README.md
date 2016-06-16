@@ -1,6 +1,6 @@
 # Considerations on Appeal Against Decision on AO An’s Fifth Request for Investigative Action
 
-សេចក្តីពិចារណាលើបណ្តឹងឧទ្ធរណ៍ប្រឆាំងនឹងសេចក្តីសម្រេចលើសំណើលើកទីប្រាំរបស់ អោ អាន សុំបំពេញកិច្ចស៊ើបសួរ
+[កោសលុប] សេចក្តីពិចារណាលើបណ្តឹងឧទ្ធរណ៍ប្រឆាំងនឹងសេចក្តីសម្រេចលើសំណើលើកទីប្រាំរបស់ សុំបំពេញកិច្ចស៊ើបសួរ
 
 - Court: Extraordinary Chambers in the Courts of Cambodia, Pre-Trial Chamber
 - Case file: CF004
@@ -9,3 +9,4 @@
 - Date: 2016-06-16 (document date recorded in the ECCC case file)
 
 - `en.md`: English, document 1206988 (ERN 01253531-01253552), <https://archive.eccc.gov.kh/api/documents/1206988/download?matterId=49>
+- `km.md`: Khmer, document 1205531 (ERN 01253577-01253606), <https://archive.eccc.gov.kh/api/documents/1205531/download?matterId=49>
