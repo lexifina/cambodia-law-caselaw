@@ -1,6 +1,6 @@
 # [Corrected 1] Consolidated Decision on International Co-Prosecutors's Requests to Disclose Case 04 Document to case 002 (D193/70, D193/72, D193/75)
 
-[កែតម្រូវ១] ដីកាសម្រេចរួមលើសំណើរបស់សហព្រះរាជអាជ្ញាអន្តរជាតិសុំដាក់បង្ហាញឯកសារនៃសំណុំរឿង ០០៤ ទៅក្នុងសំណុំរឿង ០០២ (D193/70,D193/72,D193/75)
+ដីកាសម្រេចរួមលើសំណើរបស់សហព្រះរាជអាជ្ញាអន្តរជាតិសុំដាក់បង្ហាញឯកសារនៃសំណុំរឿង ០០៤ ទៅក្នុងសំណុំរឿង ០០២ (D193/70,D193/72,D193/75)
 
 - Court: Extraordinary Chambers in the Courts of Cambodia, Office of the Co-Investigating Judges
 - Case file: CF004/2
@@ -9,3 +9,4 @@
 - Date: 2016-07-15 (document date recorded in the ECCC case file)
 
 - `en.md`: English, document 1272187 (ERN 01305470-01305476), <https://archive.eccc.gov.kh/api/documents/1272187/download?matterId=49>
+- `km.md`: Khmer, document 1271987 (ERN 01324735-01324745), <https://archive.eccc.gov.kh/api/documents/1271987/download?matterId=49>
