@@ -1,0 +1,11 @@
+# Order to Place a Document on the Case File and for Disclosure into Cases 002 and 002/1
+
+ដីកាសម្រេចដាក់ឯកសារចូលក្នុងសំណុំរឿង និងដាក់បង្ហាញឯកសារចូលក្នុងសំណុំរឿង ០០២ និង ០០២/០១
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Office of the Co-Investigating Judges
+- Case file: CF003
+- Document number: D205
+- Kind: Order
+- Date: 2016-07-28 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 1167760 (ERN 01309681-01309684), <https://archive.eccc.gov.kh/api/documents/1167760/download?matterId=49>
