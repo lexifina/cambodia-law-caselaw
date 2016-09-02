@@ -1,0 +1,11 @@
+# Decision on NUON Chea Rule 87(4) request relating 2-TCW-1005
+
+សេចក្តីសម្រេចលើសំណើរបស់មេធាវីការពារក្តី នួន ជា តាមវិធាន៨៧(៤) នៃវិធានផ្ទៃក្នុង ទាក់ទងនឹងសាក្សី 2-TCW-1005
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Trial Chamber
+- Case file: CF002
+- Document number: E424/1
+- Kind: Decision
+- Date: 2016-09-02 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 1051956 (ERN 01322894-01322895), <https://archive.eccc.gov.kh/api/documents/1051956/download?matterId=49>
