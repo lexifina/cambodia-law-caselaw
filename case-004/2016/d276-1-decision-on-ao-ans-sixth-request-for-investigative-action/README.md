@@ -1,0 +1,11 @@
+# Decision on AO An's Sixth Request for Investigative Action
+
+ដីកាសម្រេចលើសំណើទីប្រាំមួយរបស់ អោ អាន សុំឲ្យបំពេញកិច្ចស៊ើបសួរ
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Office of the Co-Investigating Judges
+- Case file: CF004
+- Document number: D276/1
+- Kind: Decision
+- Date: 2016-10-12 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 1204939 (ERN 01336631-01336645), <https://archive.eccc.gov.kh/api/documents/1204939/download?matterId=49>
