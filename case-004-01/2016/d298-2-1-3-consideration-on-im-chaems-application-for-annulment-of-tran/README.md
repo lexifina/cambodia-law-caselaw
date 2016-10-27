@@ -1,6 +1,6 @@
 # Consideration on IM Chaem's Application for Annulment of Transcripts and Written Records of Witnesses' Interviews
 
-សេចក្តីពិចារណាលើសំណើរបស់ អ៊ឹម ចែម សុំឲ្យមោឃភាពលើប្រតិចារិក និងកំណត់ហេតុនៃការស្តាប់ចម្លើយសាក្សី
+[កោសលុប] សេចក្តីពិចារណាលើសំណើរបស់ សុំឲ្យមោឃភាពលើប្រតិចារិក និងកំណត់ហេតុនៃការស្តាប់ចម្លើយសាក្សី
 
 - Court: Extraordinary Chambers in the Courts of Cambodia, Pre-Trial Chamber
 - Case file: CF004/1
@@ -9,3 +9,4 @@
 - Date: 2016-10-27 (document date recorded in the ECCC case file)
 
 - `en.md`: English, document 1208276 (ERN 01340742-01340759), <https://archive.eccc.gov.kh/api/documents/1208276/download?matterId=49>
+- `km.md`: Khmer, document 1208242 (ERN 01340778-01340802), <https://archive.eccc.gov.kh/api/documents/1208242/download?matterId=49>
