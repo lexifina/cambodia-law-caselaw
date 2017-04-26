@@ -1,0 +1,11 @@
+# [Redacted] Decision on appeal against the decision on tenth request for investigation action
+
+[កោសលុប] សាលដីកាសម្រេចលើបណ្តឹងឧទ្ធរណ៍ជំទាស់នឹងដីកាសម្រេចលើសំណើសុំឲ្យបំពេញកិច្ចស៊ើបសួរលើកទីដប់របស់
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Pre-Trial Chamber
+- Case file: CF004/2
+- Document number: D343/4
+- Kind: Decision
+- Date: 2017-04-26 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 1238696 (ERN 01454885-01454898), <https://archive.eccc.gov.kh/api/documents/1238696/download?matterId=49>
