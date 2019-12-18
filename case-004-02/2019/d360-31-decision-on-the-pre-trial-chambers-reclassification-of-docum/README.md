@@ -9,3 +9,4 @@
 - Date: 2019-12-18 (document date recorded in the ECCC case file)
 
 - `en.md`: English, document 2536805 (ERN 01634101-01634103), <https://archive.eccc.gov.kh/api/documents/2536805/download?matterId=49>
+- `km.md`: Khmer, document 2537118 (ERN 01634167-01634169), <https://archive.eccc.gov.kh/api/documents/2537118/download?matterId=49>
