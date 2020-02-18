@@ -1,0 +1,11 @@
+# Decision on International Co-Prosecutor's request for leave to Disclose a Case 004 Audio File into Case 002
+
+សេចក្តីសម្រេចលើសំណើរបស់សហព្រះរាជអាជ្ញាអន្តរជាតិ សុំការអនុញ្ញាតដាក់បង្ហាញឯកសារខ្សែអាត់សំឡេងនៃសំណុំរឿង ០០៤ ទៅក្នុងសំណុំរឿង ០០២
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Pre-Trial Chamber
+- Case file: CF004
+- Document number: D219/940/2
+- Kind: Decision
+- Date: 2020-02-18 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 1206671 (ERN 01637674-01637676), <https://archive.eccc.gov.kh/api/documents/1206671/download?matterId=49>
