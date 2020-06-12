@@ -1,0 +1,11 @@
+# Decision on the Pre-Trial Chamber’s Reclassification of Documents in Case File 004/2
+
+សេចក្តីសម្រេចលើការធ្វើចំណាត់ប្រភេទឯកសារឡើងវិញនៅក្នុងសំណុំរឿង ០០៤/២ របស់អង្គបុរេជំនុំជម្រះ
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Pre-Trial Chamber
+- Case file: CF004/2
+- Document number: D360/47
+- Kind: Decision
+- Date: 2020-06-12 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 1239044 (ERN 01644941-01644942), <https://archive.eccc.gov.kh/api/documents/1239044/download?matterId=49>
