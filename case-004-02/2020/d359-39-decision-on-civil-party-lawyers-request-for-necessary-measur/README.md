@@ -1,0 +1,11 @@
+# Decision on Civil Party Lawyers’ Request for Necessary Measures to be Taken by The Pre-Trial Chamber to Safeguard the Rights of Civil Parties to Case 004/2
+
+សេចក្តីសម្រេចលើសំណើរបស់មេធាវីដើមបណ្តឹងរដ្ឋប្បវេណី សុំឲ្យអង្គបុរេជំនុំជម្រះ ចាត់វិធានការចាំបាច់នានា ដើម្បីធានាការពារសិទ្ធិរបស់ដើមបណ្តឹងរដ្ឋប្បវេណីក្នុងសំណុំរឿង ០០៤/២
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Pre-Trial Chamber
+- Case file: CF004/2
+- Document number: D359/39
+- Kind: Decision
+- Date: 2020-07-17 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 1238684 (ERN 01652469-01652476), <https://archive.eccc.gov.kh/api/documents/1238684/download?matterId=49>
