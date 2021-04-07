@@ -1,0 +1,11 @@
+# Considerations on Appeals Against Closing Orders
+
+សេចក្តីពិចារណាលើបណ្តឹងឧទ្ធរណ៍ប្រឆាំងនឹងដីកាដំណោះស្រាយ
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Pre-Trial Chamber
+- Case file: CF003
+- Document number: D267/35
+- Kind: Decision
+- Date: 2021-04-07 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 1167043 (ERN 01666938-01667089), <https://archive.eccc.gov.kh/api/documents/1167043/download?matterId=49>
