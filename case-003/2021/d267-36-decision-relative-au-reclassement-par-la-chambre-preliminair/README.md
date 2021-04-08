@@ -1,0 +1,11 @@
+# Décision relative au reclassement par la Chambre préliminaire des documents dans le dossier n° 003
+
+សេចក្តីសម្រេចលើការធ្វើចំណាត់ប្រភេទឯកសារឡើងវិញរបស់អង្គបុរេជំនុំជម្រះនៅក្នុងសំណុំរឿង ០០៣
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Pre-Trial Chamber
+- Case file: CF003
+- Document number: D267/36
+- Kind: Decision
+- Date: 2021-04-08 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 1167763 (ERN 01667497-01667498), <https://archive.eccc.gov.kh/api/documents/1167763/download?matterId=49>
