@@ -1,0 +1,11 @@
+# Considerations on Appeal against Order on the Admissibility of Civil Party Applicants
+
+សេចក្តីពិចារណាលើបណ្តឹងឧទ្ធរណ៍ ប្រឆាំងដីកាសម្រេចលើភាពអាចទទួលយកបាននៃអ្នកដាក់ពាក្យសុំតាំងខ្លួនជាដើមបណ្តឹងរដ្ឋប្បវេណី
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Pre-Trial Chamber
+- Case file: CF003
+- Document number: D269/4
+- Kind: Decision
+- Date: 2021-06-10 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 1169127 (ERN 01672572-01672620), <https://archive.eccc.gov.kh/api/documents/1169127/download?matterId=49>
