@@ -9,3 +9,4 @@
 - Date: 2021-06-10 (document date recorded in the ECCC case file)
 
 - `en.md`: English, document 1169127 (ERN 01672572-01672620), <https://archive.eccc.gov.kh/api/documents/1169127/download?matterId=49>
+- `km.md`: Khmer, document 1168165 (ERN 01672677-01672746), <https://archive.eccc.gov.kh/api/documents/1168165/download?matterId=49>
