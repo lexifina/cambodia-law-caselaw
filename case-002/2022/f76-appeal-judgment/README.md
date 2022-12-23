@@ -1,0 +1,11 @@
+# Appeal Judgment
+
+សាលដីកា (សំណុំរឿង ០០២/០២)
+
+- Court: Extraordinary Chambers in the Courts of Cambodia, Supreme Court Chamber
+- Case file: CF002
+- Document number: F76
+- Kind: Judgment
+- Date: 2022-12-23 (document date recorded in the ECCC case file)
+
+- `en.md`: English, document 1001096 (ERN 01717037-01717898), <https://archive.eccc.gov.kh/api/documents/1001096/download?matterId=49>
