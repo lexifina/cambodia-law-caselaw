@@ -9,3 +9,4 @@
 - Date: 2024-08-22 (document date recorded in the ECCC case file)
 
 - `en.md`: English, document 2513876 (ERN 01736266-01736268), <https://archive.eccc.gov.kh/api/documents/2513876/download?matterId=49>
+- `km.md`: Khmer, document 2513877 (ERN 01736262-01736265), <https://archive.eccc.gov.kh/api/documents/2513877/download?matterId=49>
