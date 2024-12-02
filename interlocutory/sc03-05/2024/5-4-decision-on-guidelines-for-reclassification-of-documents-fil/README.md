@@ -9,3 +9,4 @@
 - Date: 2024-12-02 (document date recorded in the ECCC case file)
 
 - `en.md`: English, document 2557334 (ERN 01740428-01740432), <https://archive.eccc.gov.kh/api/documents/2557334/download?matterId=49>
+- `km.md`: Khmer, document 2557326 (ERN 01740433-01740439), <https://archive.eccc.gov.kh/api/documents/2557326/download?matterId=49>
