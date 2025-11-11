@@ -9,3 +9,4 @@
 - Date: 2025-11-11 (document date recorded in the ECCC case file)
 
 - `en.md`: English, document 2654089 (ERN 01759580-01759583), <https://archive.eccc.gov.kh/api/documents/2654089/download?matterId=49>
+- `km.md`: Khmer, document 2654091 (ERN 01759584-01759589), <https://archive.eccc.gov.kh/api/documents/2654091/download?matterId=49>
