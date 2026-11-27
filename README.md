@@ -13,6 +13,6 @@ first commit is added in its own commit, dated like the decision.
 Layout: [STRUCTURE.md](STRUCTURE.md). Sources and method: [REPRODUCE.md](REPRODUCE.md). Licence: [LICENSE](LICENSE).
 
 Not included: filings of the parties (motions, responses, annexes), evidence, transcripts and records of
-proceedings; documents not classified Public; and, as for every Lexifina case-law repository, documents whose title
+proceedings; clerical orders that decide nothing (bringing a detainee to court, redactions, schedules); documents not classified Public; and, as for every Lexifina case-law repository, documents whose title
 concerns sexual offences, children or family matters. The domestic Cambodian courts publish no open case law that
 this machine can reach (the Constitutional Council's site refuses it).
