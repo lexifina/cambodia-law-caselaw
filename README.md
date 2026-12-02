@@ -1,7 +1,7 @@
 # Cambodia: case law in git (ECCC)
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law): the case-law companion of
-[lexifina/cambodia-law](https://github.com/lexifina/cambodia-law). Private for now.
+[lexifina/cambodia-law](https://github.com/lexifina/cambodia-law).
 
 Decisions, orders and judgments of the Extraordinary Chambers in the Courts of Cambodia (ECCC): the Office of the
 Co-Investigating Judges, the Pre-Trial Chamber, the Trial Chamber and the Supreme Court Chamber, as the ECCC's
