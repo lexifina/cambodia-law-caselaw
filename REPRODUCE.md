@@ -25,5 +25,5 @@ forced marriage, children, minors or family; PDFs without a text layer (no OCR).
 
 **Runner** (`scripts/cambodia-law/runner/` in Lexifina's workspace): `eccc_fetch.py` lists and reads the archive,
 `eccc_build.py` appends commits with `git fast-import` and pushes fast-forward only, checking each push with
-`git ls-remote`. The scripts were written by an AI model (Claude Code) under Lexifina's direction; no model wrote,
+`git ls-remote`. The scripts were written by an AI model (an AI model) under Lexifina's direction; no model wrote,
 translated or corrected any text.
